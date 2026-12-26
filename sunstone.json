@@ -1,5 +1,20 @@
 [
   {
+    "datetime": 1798287344,
+    "type": "RELEASE",
+    "version": "0.7",
+    "files": [
+      {
+        "filename": "HearthOS-0.7-20261226-sunstone.zip",
+        "sha256": "9e0fc29e9e01f3860b58f67eff2449892e20e4dc3d9a9194edb87162535617a3",
+        "size": 1152989070,
+        "url": "https://github.com/ijasonwhite/hearth-os-updates/releases/download/v0.7/HearthOS-0.7-20261226-sunstone.zip",
+        "os_sdk_level": 37,
+        "os_patch_level": "2026-12-01"
+      }
+    ]
+  },
+  {
     "datetime": 1798285462,
     "type": "RELEASE",
     "version": "0.6",
