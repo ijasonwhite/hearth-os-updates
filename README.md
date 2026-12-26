@@ -10,7 +10,7 @@ There is no source code here:
 
 ## Updating a tablet that already runs Hearth OS
 
-Nothing to do by hand. Open **Settings > System > Updater**: a new build appears there, and
+Nothing to do by hand. Open **Settings > System > System updates**: a new build appears there, and
 the tablet downloads it, checks it and installs it. It only accepts builds signed with the
 Hearth OS key.
 
